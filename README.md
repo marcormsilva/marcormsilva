@@ -42,7 +42,7 @@ Atualmente estudando através da formação **Dev em Dobro**, praticando com exe
 
 | [Busca de CEP](https://github.com/marcormsilva/exercicio-buscar-dados-api-cep-info-usuario) | Consulta de endereço via API do ViaCEP, com validação de formulário | React, TypeScript, Zod, Tailwind |
 
-| [Fake Store API](https://github.com/marcormsilva/exercico-buscar-dados-api-fakestore) | Listagem de produtos consumindo API externa | React, TypeScript, Tailwind |
+| [Fake Store API](https://github.com/marcormsilva/exercicio-buscar-dados-api-fakestore) | Listagem de produtos consumindo API externa | React, TypeScript, Tailwind |
 
 > Os projetos acima foram desenvolvidos como exercícios e desafios técnicos durante a formação **Dev em Dobro**.
 
